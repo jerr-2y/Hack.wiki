@@ -1,34 +1,21 @@
-#test-channel-vscode-rubberduck
-client.ts
-index.ts
-x
-#test-channel x
-Src utils index.ts...
-1
-arjun 5:18 PM
-18 export const getExt
-19
-return vscode.exty
-export const get Extension Version (): string = { const extension = getExtension (EXTENSION_ID); return extension.packageJSON. version;
-};
-20
-21
-22
-does this look right?
-23
-#
-24
-1 replies Show less
-25
-test-account 5:19 PM: why use an arrow function?
-26
-export interface V
-os: string;
-extension: string
-editor: string;
-}?
-export const getVer 34 return { editor: vscode..
-
-os: "${os.type(
-
-extension: get
+<footer>
+</footer>*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: #fcfcfc;
+    font-family: sans-serif;
+}
+footer{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #111;
+    height: auto;
+    width: 100vw;
+    padding-top: 40px;
+    color: #fff;
+}
